@@ -11,6 +11,8 @@ calculus, and extended queries.
 
 ---
 
+**Status:** finished course project (Databases I). The organization and all data are fictional.
+
 ## Project Overview
 
 **Problem:** ArborVida Foundation managed reforestation data using
@@ -99,7 +101,7 @@ Step 2 - Connect to arborvida and run sql/01_create_tables.sql
 
 Step 3 - Load sample data: run sql/02_insert_data.sql
 
-Step 4 - Run queries: run sql/03_verification_queries.sql
+Step 4 - Run queries: run sql/03_verification_queries.sql (its integrity tests are expected to fail with constraint errors)
 
 Step 5 - Create users and roles: run sql/04_users_permissions.sql
 
@@ -172,3 +174,7 @@ Step 5 - Create users and roles: run sql/04_users_permissions.sql
 ## Author
 
 thunderfruit
+
+## License
+
+[MIT](LICENSE).
