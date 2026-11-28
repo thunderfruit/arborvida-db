@@ -1,5 +1,7 @@
 # ArborVida Foundation — Community Reforestation Management System
 
+[Español](README.es.md)
+
 A complete relational database design and implementation project for a
 fictional environmental foundation managing reforestation campaigns across
 Latin America.
